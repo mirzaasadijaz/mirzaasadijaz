@@ -1,110 +1,72 @@
-<div align="center">
+# Hi, I'm Asad Ijaz
 
-<h1>Asad Ijaz</h1>
-<h3>Data Scientist · ML &amp; LLM/RAG Agents</h3>
-<p><i>I build predictive models and the software that puts them to work.</i></p>
+**AI Chatbot & Automation Developer** · Data Scientist · Python & Laravel
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&height=40&lines=Predictive+ML+and+churn+modeling;LLM+and+RAG+agents+with+LangGraph;Data+pipelines+and+automation+in+Python" alt="Predictive ML, LLM and RAG agents, data pipelines" />
+I build AI assistants that answer from your own data, automate repetitive business workflows, and integrate AI into existing applications.
 
-<br/>
-
-<a href="https://www.linkedin.com/in/asad-ijaz-data-scientist/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.asadijaz.xyz/"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=flask&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:mirzaasadijaz@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://hub.docker.com/u/mirzaasadijaz"><img src="https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" /></a>
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-asadijaz.xyz-2F81F7?style=flat-square)](https://www.asadijaz.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asad%20Ijaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asad-ijaz-data-scientist/)
+[![Email](https://img.shields.io/badge/Email-mirzaasadijaz%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mirzaasadijaz@gmail.com)
 
 ---
 
-## 👋 About
+## About me
 
-I'm a **Data Scientist** based in Faisalabad, Pakistan. I take a problem from raw data to something people can use: cleaning and exploring the data, training the model, then wrapping it in an app or pipeline.
+Most data projects die in a notebook. Mine ship as apps.
 
-Lately my work is agentic: LangGraph systems that retrieve, grade their own answers and correct course, plus a voice assistant that works in Urdu and English.
+I'm an AI Chatbot and Automation Developer with a background in data science and 2.5 years of professional Laravel/PHP development experience. I build practical AI applications, document-based assistants, Python automations, and backend integrations designed to solve real business problems.
 
-- 🔮 **Predictive ML:** churn prediction and recommendation systems, from SQL and EDA to a deployed app
-- 🤖 **LLM and RAG agents:** hybrid search (dense + BM25), cross-encoder reranking, self-correcting retrieval
-- ⚙️ **Apps and automation:** Streamlit, Flask, Laravel and FastAPI apps, plus Selenium and Pandas data pipelines
+- **Now:** Data Scientist at **Optimum Tech**, and available for freelance AI and automation projects worldwide.
+- **Before:** Professional Laravel/PHP backend development at Optimum Tech and IMPEKT Limited.
+- **Focus:** RAG systems, AI agents built with LangGraph, and backend integrations that are maintainable and actually work.
+- **Education:** BS Computer Science, University of Agriculture, Faisalabad.
+- **Languages:** English and Urdu.
 
-**Right now**
-- 💼 Data Scientist at **Optimum Tech** (since Jul 2026)
-- 🧑‍💻 Freelance AI and backend developer (since Feb 2026)
-- 🎓 BS Computer Science, University of Agriculture, Faisalabad (2024 to 2028)
+## What I build
 
----
+| Service | How it helps |
+|---|---|
+| **AI chatbots & customer support** | Custom assistants that answer from your product catalog, FAQs, policies, and knowledge base, so customers get accurate answers without waiting for a person. |
+| **RAG & document intelligence** | Question answering over your documents using semantic search, keyword search, reranking, and answer checks, so your team finds the right information in seconds instead of searching files. |
+| **Business workflow automation** | Python automations for data collection, file processing, reporting, and other repetitive manual work, so hours of routine tasks run on their own. |
+| **Backend & AI integration** | AI features and APIs added to existing Laravel, Flask, and FastAPI applications, so you get AI capabilities without rebuilding the system you already have. |
 
-## 🚀 Featured Projects
+Service details and selected work are on my [portfolio](https://www.asadijaz.xyz/).
+
+## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Telecom Customer Retention**](https://github.com/mirzaasadijaz/Telecom-Customer-Retention-Intelligence-System) | End-to-end churn prediction: SQL data normalization, EDA, model training and an interactive Streamlit app | `Python` `SQL` `Streamlit` |
-| [**Agentic RAG with Reranking**](https://github.com/mirzaasadijaz/Agentic-RAG-with-LangGraph-Hybrid-Search-Reranking) | An agent that routes each question, retrieves with dense + BM25 search, reranks with a cross-encoder, grades the result and corrects itself | `LangGraph` `RAG` |
-| [**JARVIS**](https://github.com/mirzaasadijaz/JARVIS) | Urdu and English voice assistant behind a wake word and PIN, with a LangGraph agent, 35 tools and RAG over local files | `LangGraph` `Voice` `RAG` |
-| [**Aura Accessories Assistant**](https://github.com/mirzaasadijaz/Aura-Accessories-Agentic-RAG-Chatbot) | Agentic RAG shopping chatbot for a luxury fashion brand, built as a LangGraph ReAct agent on Groq | `LangGraph` `Groq` `RAG` |
-| [**AI Email Dispatcher**](https://github.com/mirzaasadijaz/AI-Agent-Email-Dispatcher) | A Gemini-powered LangGraph workflow that writes, themes, illustrates and sends personalised bulk email | `LangGraph` `Gemini` `Streamlit` |
-| [**Autonomous LinkedIn Publisher**](https://github.com/mirzaasadijaz/Autonomous-LinkedIn-AI-Publisher) | Multi-agent pipeline that finds a trending topic, researches it, writes a post, fact-checks it and publishes | `LangGraph` `Docker` |
-| [**University Timetable System**](https://github.com/mirzaasadijaz/university-timetable-management-system) | Flask + MySQL scheduling app with Admin, Teacher and Student roles and automatic clash detection | `Flask` `MySQL` |
+| [**Aura Assistant**](https://github.com/mirzaasadijaz/Aura-Accessories-Agentic-RAG-Chatbot)<br><sub>AI shopping & support assistant</sub> | Answers product and store questions for a fashion accessories store. A LangGraph agent decides whether to search uploaded store documents or the web, and keeps per-visitor conversation memory. Includes a document upload page and a REST API. | Python · FastAPI · LangGraph · Groq · ChromaDB · Docker |
+| [**DocAnswer: Agentic RAG**](https://github.com/mirzaasadijaz/Agentic-RAG-with-LangGraph-Hybrid-Search-Reranking)<br><sub>Document question answering</sub> | Routes each question, retrieves with hybrid search (dense vectors + BM25), reranks with a local cross-encoder, grades the results, and rewrites the query when retrieval is weak, with a web-search fallback. | Python · LangGraph · LangChain · ChromaDB · Streamlit · Docker |
+| [**Prize Bond Manager**](https://github.com/mirzaasadijaz/prize_bond_manager)<br><sub>Desktop data management app</sub> | Imports records from CSV, Excel, Word, and text files, fetches official draw results automatically, matches them against stored records, and holds every match for human approval before it is recorded. About 18,000 lines of Python with an automated test suite. | Python · PyQt6 · SQLite · FastAPI · pytest |
+| [**University Timetable System**](https://github.com/mirzaasadijaz/university-timetable-management-system)<br><sub>Scheduling web app</sub> | Schedules classes with role-based access and automatic detection of teacher, room, and section conflicts, plus a clash report and CSV/Excel import and export. | Python · Flask · SQLAlchemy · SQL |
+| [**Autonomous LinkedIn AI Publisher**](https://github.com/mirzaasadijaz/Autonomous-LinkedIn-AI-Publisher)<br><sub>Automation experiment</sub> | A multi-agent workflow that picks a topic, researches it, drafts a post, runs an AI fact-check loop, and publishes through the LinkedIn API. | Python · LangGraph · Groq · Gemini · FastAPI · Docker |
+| [**JARVIS**](https://github.com/mirzaasadijaz/JARVIS)<br><sub>R&D: personal AI assistant</sub> | An experimental multi-tool agent with Urdu and English voice behind a wake word and PIN, WhatsApp routing, desktop automation, and RAG over local files. | Python · LangGraph · ChromaDB · FastAPI |
 
-### 📚 Project collections
+## Technical capabilities
 
-| Repo | Inside |
+| Area | Tools |
 |---|---|
-| [deep-learning-projects](https://github.com/mirzaasadijaz/deep-learning-projects) | MNIST (ANN, CNN), CIFAR-10, Cats vs Dogs with transfer learning, tuned California Housing ANN, LSTM next-word predictor |
-| [machine-learning-projects](https://github.com/mirzaasadijaz/machine-learning-projects) | Heart disease classifier, insurance cost regression, housing price pipeline, movie recommender |
-| [data-science-projects](https://github.com/mirzaasadijaz/data-science-projects) | Exploratory data analysis and BI projects in Python and Excel |
-| [rag-projects](https://github.com/mirzaasadijaz/rag-projects) | Small RAG and LangGraph agent experiments |
+| **AI & LLM engineering** | RAG · LangGraph · LangChain · AI agents · Hybrid search · Reranking · ChromaDB · Gemini API · Groq API |
+| **Backend & APIs** | Python · FastAPI · Flask · PHP · Laravel · REST APIs |
+| **Data & automation** | Pandas · NumPy · Selenium · SQL · MySQL · SQLite · File processing |
+| **Engineering & deployment** | Git · GitHub · Docker · Automated testing (pytest) |
 
----
+## Engineering approach
 
-## 🛠️ Tech Stack
+- **Ship applications, not notebooks.** A model or prompt is only useful once people can use it through an app, an API, or an automation.
+- **Ground AI in real data.** Assistants should answer from the business's own documents and records, and say so when they don't know.
+- **Design for maintenance.** Clear APIs, small modules, and integrations that the next developer can understand.
+- **Measure, then trust.** Automated tests for the software and measurable evaluation for retrieval and answers.
+- **Keep people in the loop.** Sensitive actions, such as recording results or publishing content, should wait for human review.
 
-**Data and ML**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+## Let's build something useful
 
-**LLM and agents**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+I'm available for freelance AI chatbot development, business automation, document intelligence, and backend integration projects.
 
-**Web, data and tools**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+If your business spends too much time answering repetitive questions, searching documents, or manually processing data, let's discuss how software and AI can help.
 
----
+**Explore my services and selected work on my [portfolio](https://www.asadijaz.xyz/).**
 
-## 🤝 Work with me
-
-I'm open to **freelance projects**:
-
-- Predictive ML models and dashboards
-- RAG chatbots and LLM agents
-- Data pipelines, web scraping and automation
-- Flask and Laravel web apps
-
-📩 Message me on [LinkedIn](https://www.linkedin.com/in/asad-ijaz-data-scientist/) or email [mirzaasadijaz@gmail.com](mailto:mirzaasadijaz@gmail.com).
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com?user=mirzaasadijaz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirzaasadijaz&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&langs_count=6" alt="Top languages" />
-
-</div>
+[Portfolio](https://www.asadijaz.xyz/) · [LinkedIn](https://www.linkedin.com/in/asad-ijaz-data-scientist/) · [mirzaasadijaz@gmail.com](mailto:mirzaasadijaz@gmail.com)
